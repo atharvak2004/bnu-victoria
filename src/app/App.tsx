@@ -47,17 +47,17 @@ const SVC = {
     {
       name: "Professional Hair Cutting",
       desc: "Professional haircut and styling tailored to your look.",
-      image: "public/split_0_0.png",
+      image: "/split_0_0.png",
     },
     {
       name: "Hair Colour",
       desc: "Premium hair colouring and colour enhancement services.",
-      image: "public/split_0_1.png",
+      image: "/split_0_1.png",
     },
     {
       name: "Hair Styling",
       desc: "Everyday and special occasion hair styling.",
-      image: "public/split_0_2.png",
+      image: "/split_0_2.png",
     },
   ],
 
@@ -65,17 +65,17 @@ const SVC = {
     {
       name: "Hair Treatments",
       desc: "Repair, nourishment and scalp care treatments.",
-      image: "public/split_0_3.png",
+      image: "/split_0_3.png",
     },
     {
       name: "Deep Conditioning",
       desc: "Restore moisture and shine.",
-      image: "public/split_0_4.png",
+      image: "/split_0_4.png",
     },
     {
       name: "Scalp Care",
       desc: "Healthy scalp treatments for stronger hair.",
-      image: "public/split_1_0.png",
+      image: "/split_1_0.png",
     },
   ],
 
@@ -83,17 +83,17 @@ const SVC = {
     {
       name: "Men's Grooming",
       desc: "Professional haircuts and beard grooming.",
-      image: "public/split_1_1.png",
+      image: "/split_1_1.png",
     },
     {
       name: "Beard Grooming",
       desc: "Professional beard shaping and styling.",
-      image: "public/split_1_2.png",
+      image: "/split_1_2.png",
     },
     {
       name: "Hair Colour",
       desc: "Hair colouring for men.",
-      image: "public/split_1_3.png",
+      image: "/split_1_3.png",
     },
   ],
 
@@ -101,17 +101,17 @@ const SVC = {
     {
       name: "Women's Hair Services",
       desc: "Complete range of women's salon services.",
-      image: "public/split_1_4.png",
+      image: "/split_1_4.png",
     },
     {
       name: "Hair Styling",
       desc: "Beautiful styling for every occasion.",
-      image: "public/split_2_0.png",
+      image: "/split_2_0.png",
     },
     {
       name: "Hair Care",
       desc: "Professional care for healthy, beautiful hair.",
-      image: "public/split_2_1.png", // replace with another image if available
+      image: "/split_2_1.png", // replace with another image if available
     },
   ],
 
@@ -119,17 +119,17 @@ const SVC = {
     {
       name: "Future Beauty & Wellness Services",
       desc: "Exciting beauty and wellness services coming soon.",
-      image: "public/split_2_2.png", // replace if you have more images
+      image: "/split_2_2.png", // replace if you have more images
     },
     {
       name: "Skin Care",
       desc: "Upcoming skincare solutions.",
-      image: "public/split_2_3.png",
+      image: "/split_2_3.png",
     },
     {
       name: "Beauty Treatments",
       desc: "Future premium beauty experiences.",
-      image: "public/split_2_4.png",
+      image: "/split_2_4.png",
     },
   ],
 };
@@ -735,27 +735,27 @@ function MembershipBenefits() {
   const membershipFeatures = [
   {
     title: "Priority Booking",
-    image: "public/ChatGPT Image Jul 11, 2026, 02_29_55 PM.png",
+    image: "/ChatGPT Image Jul 11, 2026, 02_29_55 PM.png",
   },
   {
     title: "Exclusive Discounts",
-    image: "public/ms 1.png",
+    image: "/ms 1.png",
   },
   {
     title: "Birthday Rewards",
-    image: "public/ms 3.png",
+    image: "/ms 3.png",
   },
   {
     title: "Loyalty Points",
-    image: "public/ms 2.png",
+    image: "/ms 2.png",
   },
   {
     title: "Special Promotions",
-    image: "public/ms 6.png",
+    image: "/ms 6.png",
   },
   {
     title: "Early Access to New Services",
-    image: "public/ms 5.png",
+    image: "/ms 5.png",
   },
 ];
 
@@ -836,37 +836,37 @@ function ReadyForTransformation() {
 function WhyUs() {
   const items = [
     {
-      image: "public/salon_image_1.png",
+      image: "/salon_image_1.png",
       title: "AI-Powered Smart Salon Experience",
       desc: "Experience modern salon services enhanced with AI technology for a personalized salon experience.",
     },
     {
-      image: "public/salon_image_2.png",
+      image: "/salon_image_2.png",
       title: "Virtual Hairstyle & Hair Colour Preview",
       desc: "Preview hairstyles and hair colours before making your final decision.",
     },
     {
-      image: "public/salon_image_3.png",
+      image: "/salon_image_3.png",
       title: "Personalized Digital Customer Profiles",
       desc: "We securely store your preferences, service history, and recommendations for future visits.",
     },
     {
-      image: "public/salon_image_4.png",
+      image: "/salon_image_4.png",
       title: "Premium Hair & Beauty Services",
       desc: "Professional haircuts, styling, colouring, and beauty services using premium products.",
     },
     {
-      image: "public/salon_image_5.png",
+      image: "/salon_image_5.png",
       title: "Modern Online Booking",
       desc: "Book appointments quickly and conveniently through our online booking system.",
     },
     {
-      image: "public/salon_image_6.png",
+      image: "/salon_image_6.png",
       title: "Customer Loyalty & Membership Programs",
       desc: "Enjoy exclusive rewards, discounts, and personalized membership benefits.",
     },
     {
-      image: "public/salon_image_7.png",
+      image: "/salon_image_7.png",
       title: "Comfortable & Welcoming Environment",
       desc: "Relax in a modern, friendly salon designed to provide an exceptional customer experience.",
     },
@@ -910,31 +910,31 @@ function HomeServices() {
   const services = [
     {
       title: "Professional Hair Cutting",
-      image: "public/serv 1.png",
+      image: "/serv 1.png",
     },
     {
       title: "Hair Colour",
-      image: "public/ser 2.png",
+      image: "/ser 2.png",
     },
     {
       title: "Hair Styling",
-      image: "public/ser 3.png",
+      image: "/ser 3.png",
     },
     {
       title: "Hair Treatments",
-      image: "public/ser4.png",
+      image: "/ser4.png",
     },
     {
       title: "Men's Grooming",
-      image: "public/ser 6.png",
+      image: "/ser 6.png",
     },
     {
       title: "Women's Hair Services",
-      image: "public/ser 5.png",
+      image: "/ser 5.png",
     },
     {
       title: "Future Beauty & Wellness Services",
-      image: "public/ser 7.png",
+      image: "/ser 7.png",
     },
   ];
 
@@ -1158,12 +1158,12 @@ function Services() {
 function SmartSalonExperience() {
 
   const profiles = [
-    { title: "Hair History", image: "public/cp (1.).png" },
-    { title: "Colour Preferences", image: "public/cp (2).png" },
-    { title: "Products Used", image: "public/cp (3.).png" },
-    { title: "Consultation Notes", image: "public/cp (4.).png" },
-    { title: "Service History", image: "public/cp (5).png" },
-    { title: "Personalized Experience", image: "public/cp (6.).png" },
+    { title: "Hair History", image: "/cp (1.).png" },
+    { title: "Colour Preferences", image: "/cp (2).png" },
+    { title: "Products Used", image: "/cp (3.).png" },
+    { title: "Consultation Notes", image: "/cp (4.).png" },
+    { title: "Service History", image: "/cp (5).png" },
+    { title: "Personalized Experience", image: "/cp (6.).png" },
   ];
   const bookingFeatures = [
     {
@@ -1320,58 +1320,58 @@ function AISmartSalonExperience() {
   {
     title: "Smart Salon Experience",
     desc: "We integrate technology into the customer journey to create a modern, interactive, and personalized salon experience.",
-    image: "public/se1.png",
+    image: "/se1.png",
   },
   {
     title: "AI Smart Mirror Technology",
     desc: "Preview hairstyles before making a decision. Build confidence. Improve consultations. Reduce uncertainty.",
-    image: "public/se2.png",
+    image: "/se2.png",
   },
   {
     title: "Personalized Customer Experience",
     desc: "Every customer receives recommendations based on their individual preferences and service history.",
-    image: "public/se3.png",
+    image: "/se3.png",
   },
   {
     title: "Digital Customer Profiles",
     desc: "We remember your favourite hairstyle, colour, products, and preferences to provide consistent service every time you visit.",
-    image: "public/se3.png",
+    image: "/se3.png",
   },
   {
     title: "Membership & Loyalty",
     desc: "Rewarding long-term relationships with exclusive offers and personalized benefits.",
-    image: "public/se5.png",
+    image: "/se5.png",
   },
   {
     title: "Professional Team",
     desc: "Experienced professionals committed to delivering exceptional customer care and outstanding results.",
-    image: "public/se6.png",
+    image: "/se6.png",
   },
 ];
 const membershipFeatures = [
   {
     title: "Priority Booking",
-    image: "public/ChatGPT Image Jul 11, 2026, 02_29_55 PM.png",
+    image: "/ChatGPT Image Jul 11, 2026, 02_29_55 PM.png",
   },
   {
     title: "Exclusive Discounts",
-    image: "public/ms 1.png",
+    image: "/ms 1.png",
   },
   {
     title: "Birthday Rewards",
-    image: "public/ms 3.png",
+    image: "/ms 3.png",
   },
   {
     title: "Loyalty Points",
-    image: "public/ms 2.png",
+    image: "/ms 2.png",
   },
   {
     title: "Special Promotions",
-    image: "public/ms 6.png",
+    image: "/ms 6.png",
   },
   {
     title: "Early Access to New Services",
-    image: "public/ms 5.png",
+    image: "/ms 5.png",
   },
 ];
   return (
